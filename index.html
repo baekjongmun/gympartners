@@ -146,14 +146,14 @@ section[id],div[id="top"]{scroll-margin-top:76px}
 .brand__logo{height:42px;width:auto;flex:none}
 .nav{display:flex;gap:4px;margin-left:auto}
 .nav a{
-  padding:10px 14px;font-size:14.5px;font-weight:600;color:#c6cdd5;border-radius:8px;
+  padding:10px 14px;font-size:14.5px;font-weight:600;color:#c6cdd5;border-radius:8px;white-space:nowrap;
   transition:color .18s,background .18s;
 }
 .nav a:hover{color:#fff;background:rgba(255,255,255,.06)}
 .header__cta{display:flex;align-items:center;gap:10px;margin-left:12px}
 .header__tel{
   display:flex;align-items:center;gap:8px;font-weight:800;font-size:15.5px;letter-spacing:-.01em;color:#fff;
-  padding:10px 12px;border-radius:8px;
+  padding:10px 12px;border-radius:8px;white-space:nowrap;
 }
 .header__tel svg{width:16px;height:16px;color:var(--red-bright)}
 .menu-btn{display:none;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid var(--line-strong);border-radius:10px;margin-left:auto}
@@ -575,6 +575,8 @@ section[id],div[id="top"]{scroll-margin-top:76px}
 /* ============ 반응형 ============ */
 @media (max-width:1180px){
   .header__cta .btn{display:none}
+  .nav{gap:0}
+  .nav a{padding:10px 9px;font-size:13.5px}
 }
 @media (max-width:1080px){
   .section{padding:84px 0}
