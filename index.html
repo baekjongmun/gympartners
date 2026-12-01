@@ -53,6 +53,7 @@
       },
       "image": "https://gympartners.co.kr/images/factory-exterior-og.jpg",
       "logo": "https://gympartners.co.kr/images/logo-gympartners.svg",
+      "sameAs": ["https://blog.naver.com/gymbaek"],
       "priceRange": "₩₩",
       "areaServed": [
         { "@type": "Country", "name": "대한민국" },
@@ -227,10 +228,14 @@ section[id],div[id="top"]{scroll-margin-top:76px}
 .brand__logo{height:42px;width:auto;flex:none}
 .nav{display:flex;gap:4px;margin-left:auto}
 .nav a{
+  display:inline-flex;align-items:center;gap:5px;
   padding:10px 14px;font-size:14.5px;font-weight:600;color:#c6cdd5;border-radius:8px;white-space:nowrap;
   transition:color .18s,background .18s;
 }
 .nav a:hover{color:#fff;background:rgba(255,255,255,.06)}
+.nav__ico{width:11px;height:11px;flex:none;transform:rotate(-45deg);opacity:.7}
+.nav a:hover .nav__ico{opacity:1}
+.nav__blog{color:#dbe2e9}
 .header__cta{display:flex;align-items:center;gap:10px;margin-left:12px}
 .header__tel{
   display:flex;align-items:center;gap:8px;font-weight:800;font-size:15.5px;letter-spacing:-.01em;color:#fff;
@@ -665,6 +670,9 @@ section[id],div[id="top"]{scroll-margin-top:76px}
   .nav a{padding:10px 9px;font-size:13.5px}
 }
 @media (max-width:1080px){
+  .header__in{gap:16px}
+  .nav a{padding:10px 6px;font-size:12.5px}
+  .nav__ico{width:10px;height:10px}
   .section{padding:84px 0}
   .faq-layout{grid-template-columns:1fr;gap:36px}
   .faq-aside{position:static}
@@ -686,6 +694,10 @@ section[id],div[id="top"]{scroll-margin-top:76px}
   .hero__bar li:nth-child(3),.hero__bar li:nth-child(4){border-top:1px solid rgba(255,255,255,.08)}
   .gallery{grid-template-columns:repeat(2,1fr)}
   .gal--wide,.gal--banner{grid-column:span 2}
+}
+@media (max-width:940px){
+  .header__in{gap:12px}
+  .nav a{padding:10px 5px}
 }
 @media (max-width:640px){
   .case-note{padding:22px 20px;gap:14px}
@@ -859,6 +871,10 @@ section[id],div[id="top"]{scroll-margin-top:76px}
       <rect x="3" y="5.2" width="18" height="13.6" rx="2.4"/>
       <path d="m4.2 7.4 7.8 5.6 7.8-5.6"/>
     </symbol>
+    <symbol id="i-blog" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 12.6V19a1.9 1.9 0 0 1-1.9 1.9H5.9A1.9 1.9 0 0 1 4 19V5.9A1.9 1.9 0 0 1 5.9 4h6.5"/>
+      <path d="m9.2 13.6 7.7-7.7a1.9 1.9 0 0 1 2.7 2.7l-7.7 7.7-3.2.9z"/>
+    </symbol>
   </defs>
 </svg>
 
@@ -877,6 +893,7 @@ section[id],div[id="top"]{scroll-margin-top:76px}
       <a href="#new">신품 기구</a>
       <a href="#sale">중고 기구</a>
       <a href="#faq">자주 묻는 질문</a>
+      <a class="nav__blog" href="https://blog.naver.com/gymbaek" target="_blank" rel="noopener noreferrer">블로그<svg class="nav__ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </nav>
 
     <div class="header__cta">
@@ -897,6 +914,7 @@ section[id],div[id="top"]{scroll-margin-top:76px}
     <a href="#new">신품 기구 판매 <span>NEW</span></a>
     <a href="#sale">중고 기구 판매 <span>FOR SALE</span></a>
     <a href="#faq">자주 묻는 질문 <span>FAQ</span></a>
+    <a href="https://blog.naver.com/gymbaek" target="_blank" rel="noopener noreferrer">네이버 블로그 <span>BLOG</span></a>
     <a class="btn btn--red" href="tel:01094784210"><svg aria-hidden="true"><use href="#i-phone"/></svg>010-9478-4210 전화 상담</a>
   </div>
 </header>
@@ -920,6 +938,7 @@ section[id],div[id="top"]{scroll-margin-top:76px}
       <div class="hero__actions">
         <a class="btn btn--red" href="tel:01094784210"><svg aria-hidden="true"><use href="#i-phone"/></svg>전화 상담 010-9478-4210</a>
         <a class="btn btn--ghost" href="sms:01094784210?body=%EC%A7%90%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4%20%EB%A6%AC%ED%8F%BC%20%EA%B2%AC%EC%A0%81%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0A%EA%B8%B0%EC%A2%85%3A%20%0A%EC%88%98%EB%9F%89%3A%20%0A%EC%A7%80%EC%97%AD%3A%20%0A%EC%82%AC%EC%A7%84%EC%B2%A8%EB%B6%80%3A%20"><svg aria-hidden="true"><use href="#i-sms"/></svg>사진으로 문자 견적</a>
+        <a class="btn btn--ghost" href="https://blog.naver.com/gymbaek" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-blog"/></svg>네이버 블로그 보기</a>
       </div>
       <div class="hero__brands" aria-label="주요 취급 브랜드">
         <span>CYBEX</span><i aria-hidden="true"></i>
@@ -1479,6 +1498,7 @@ section[id],div[id="top"]{scroll-margin-top:76px}
         <a href="tel:01094784210">전화 010-9478-4210</a><br>
         <a href="sms:01094784210">문자 010-9478-4210</a><br>
         <a href="mailto:baekgoon76@naver.com">이메일 baekgoon76@naver.com</a><br>
+        <a href="https://blog.naver.com/gymbaek" target="_blank" rel="noopener noreferrer">네이버 블로그 blog.naver.com/gymbaek</a><br>
         <span>사진 견적 · 상담 무료</span>
       </div>
     </div>
