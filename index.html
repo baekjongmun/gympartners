@@ -666,6 +666,11 @@ body.menu-open{overflow:hidden}
   mobileNav.querySelectorAll("a").forEach(function (a) {
     a.addEventListener("click", closeMenu);
   });
+  document.addEventListener("click", function (e) {
+    if (!mobileNav.classList.contains("is-open")) return;
+    if (mobileNav.contains(e.target) || menuBtn.contains(e.target)) return;
+    closeMenu();
+  });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && mobileNav.classList.contains("is-open")) {
       closeMenu();
